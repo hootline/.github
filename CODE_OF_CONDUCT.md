@@ -1,6 +1,6 @@
 # Code of Conduct
 
-Helpowl adopts the [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/) as the code of conduct for all Helpowl repositories and community spaces.
+Hootline adopts the [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/) as the code of conduct for all Hootline repositories and community spaces.
 
 ## In short
 
@@ -11,6 +11,6 @@ Helpowl adopts the [Contributor Covenant, version 2.1](https://www.contributor-c
 
 ## Report a problem
 
-Send an email to **conduct@helpowl.ai**. We read every report and keep it confidential.
+Send an email to **conduct@hootline.ai**. We read every report and keep it confidential.
 
 The maintainers can remove, edit or reject comments, commits, code, issues and other contributions that break this code of conduct. They can also ban people temporarily or permanently.

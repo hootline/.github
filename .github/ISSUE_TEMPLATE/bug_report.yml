@@ -22,14 +22,14 @@ body:
   - type: input
     id: version
     attributes:
-      label: Helpowl version
+      label: Hootline version
       placeholder: e.g. 0.1.0
   - type: dropdown
     id: deployment
     attributes:
       label: Deployment
       options:
-        - Helpowl Cloud
+        - Hootline Cloud
         - Self-hosted (Docker Compose)
         - Self-hosted (Helm / Kubernetes)
         - Other

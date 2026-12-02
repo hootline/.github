@@ -1,4 +1,4 @@
-# Contributing to Helpowl
+# Contributing to Hootline
 
 Thank you for your help.
 
